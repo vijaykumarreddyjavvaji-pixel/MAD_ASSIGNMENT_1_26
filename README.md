@@ -30,6 +30,4 @@
 
 
 
-## 🤩 Don't forget to give ⭐ to this repository
-<img src="https://forthebadge.com/images/badges/built-with-love.svg">
-<img src="https://forthebadge.com/images/badges/made-with-kotlin.svg">
+
